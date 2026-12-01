@@ -1,38 +1,62 @@
 # MATIG CRM
 
-Starter project scaffold for the MATIG Technologix internal CRM.
+**MATIG CRM** is an internal Customer Relationship Management platform being developed for **MATIG Technologix**.
 
-## Current scope
+## Our Goal
 
-- React + TypeScript + Vite foundation
-- Empty application shell
-- No sample leads, sample categories, demo users, or seeded records
-- No database connection or authentication configured yet
-- Brand colors and final UI design intentionally left for review
+Our goal is to build a modern, secure, reliable, and fully responsive CRM platform that helps MATIG Technologix manage business relationships, organize leads, track sales opportunities, coordinate team activities, and streamline client communication.
 
-## Requirements
+The platform will be developed incrementally, with a focus on usability, performance, security, and long-term scalability.
+
+## Project Goals
+
+- Build a modern and intuitive CRM interface.
+- Manage leads, companies, and business contacts.
+- Organize and track the sales pipeline.
+- Schedule follow-ups and maintain communication history.
+- Manage outreach activities and campaigns.
+- Monitor business performance through analytics and reports.
+- Support administrative and team-member access.
+- Maintain secure data management and access permissions.
+- Provide a fully responsive experience across mobile, tablet, and desktop devices.
+
+## Technology
+
+- React
+- TypeScript
+- Vite
+- Supabase / PostgreSQL (planned backend)
+- GitHub (source control)
+- Vercel (planned deployment)
+
+## Development Requirements
 
 - Node.js 20.19+ or 22.12+
 - npm
 
-## Run locally
+## Run Locally
 
 ```bash
 npm install
 npm run dev
 ```
 
-## Build
+## Production Build
 
 ```bash
 npm run build
 ```
 
-## Planned architecture
+## Development & Technical Management
 
-The project will grow incrementally. Supabase, multi-user roles, lead management,
-pipeline, outreach tracking, and deployment will be added only when requested
-and reviewed.
+**Muhammad Mehboob**  
+Developer & Technical Manager  
+MATIG Technologix
 
-Do not put secrets in frontend environment variables. Supabase service-role keys
-must never be exposed to the browser.
+## Project Website
+
+[matigtechnologix.online](https://matigtechnologix.online)
+
+---
+
+© MATIG Technologix. All rights reserved.
